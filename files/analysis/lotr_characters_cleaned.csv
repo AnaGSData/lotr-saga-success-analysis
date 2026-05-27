@@ -1,0 +1,912 @@
+,gender,name,race
+0,Female,Adanel,Man
+1,Male,Boromir,Man
+2,Male,Lagduf,Orc
+3,Male,Tarcil,Man
+4,Male,Fire-drake of Gondolin,Dragon
+5,Male,Ar-Adûnakhôr,Man
+6,Male,Annael,Elf
+7,Male,Angrod,Elf
+8,Unknown,Angrim,Unknown
+9,Male,Anárion,Man
+10,Male,Ar-Pharazôn,Man
+11,Male,Ar-Sakalthôr,Man
+12,Male,Ar-Gimilzôr,Man
+13,Male,Angelimir,Man
+14,Unknown,Angelimar,Unknown
+15,Male,Angbor,Man
+16,Unknown,Nurwë,Elf
+17,Unknown,Linda (Baggins) Proudfoot,Unknown
+18,Unknown,Bodo Proudfoot,Unknown
+19,Male,Penlod,Elf
+20,Male,Pengolodh,Elf
+21,Male,Tarannon Falastur,Man
+22,Female,Tar-Vanimeldë,Man
+23,Female,Tar-Telperiën,Man
+24,Male,Tar-Telemmaitë,Man
+25,Male,Tar-Súrion,Man
+26,Male,Tar-Palantir,Man
+27,Female,Tar-Míriel,Man
+28,Male,Tar-Minastir,Man
+29,Male,Tar-Elendil,Man
+30,Male,Tar-Calmacil,Man
+31,Male,Tar-Atanamir,Man
+32,Male,Tar-Meneldur,Man
+33,Male,Tar-Ardamin,Man
+34,Male,Tar-Ciryatan,Man
+35,Male,Tar-Anárion,Man
+36,Female,Tar-Ancalimë,Man
+37,Male,Tar-Ancalimon,Man
+38,Male,Tar-Amandil,Man
+39,Male,Tar-Alcarin,Man
+40,Unknown,Tanta (Hornblower) Baggins,Unknown
+41,Female,Morwen Steelsheen,Man
+42,Unknown,Squint-eyed Southerner,Unknown
+43,Male,Soronto,Man
+44,Male,Tar-Aldarion,Man
+45,Male,Finwë,Elf
+46,Male,Finrod,Elf
+47,Male,Fingon,Elf
+48,Male,Fingolfin,Elf
+49,Female,Finduilas of Dol Amroth,Man
+50,Female,Finduilas,Elf
+51,Female,Findis,Elf
+52,Male,Findegil,Man
+53,Male,Finarfin,Elf
+54,Unknown,Fimbrethil,Unknown
+55,Male,Ferumbras Took II,Hobbit
+56,Male,Bill Ferny,Man
+57,Male,Fengel,Man
+58,Unknown,Fastred of Greenholm,Unknown
+59,Male,Fastred (Pelennor Fields),Man
+60,Male,Fastred,Man
+61,Male,Fastolph Bolger,Hobbit
+62,Male,Farin,Dwarf
+63,Male,Faramir (son of Ondoher),Man
+64,Male,Faramir,Man
+65,Unknown,Falathar,Unknown
+66,Unknown,Elfstan Fairbairn,Unknown
+67,Male,Snaga (Two Towers orc),Orc
+68,Male,Snaga,Orc
+69,Male,Smaug,Dragon
+70,Unknown,Seers,Unknown
+71,Male,Robin Smallburrow,Hobbit
+72,Male,Siriondil,Man
+73,Female,Silmariën,Man
+74,Female,Shelob,Spider
+75,Male,Shagrat,Orc
+76,Male,Scatha,Dragon
+77,Male,Sauron,Ainur
+78,Male,Saruman,Ainur
+79,Unknown,Saradoc Brandybuck,Unknown
+80,Male,Salmar,Ainur
+81,Male,Saradas Brandybuck,Hobbit
+82,Male,Sangahyando,Man
+83,Male,Ted Sandyman,Hobbit
+84,Unknown,Sandyman,Unknown
+85,Male,Salgant,Elf
+86,Male,Sagroth,Man
+87,Male,Saeros,Elf
+88,Male,Saelon,Man
+89,Male,Sador,Man
+90,Male,Sadoc Brandybuck,Hobbit
+91,Male,Lotho Sackville-Baggins,Hobbit
+92,Female,Lobelia Sackville-Baggins,Hobbit
+93,Unknown,Camellia (Sackville) Baggins,Unknown
+94,Male,Rómendacil II,Man
+95,Male,Rúmil (Noldo),Elf
+96,Male,Rómendacil I,Man
+97,Female,Rían (Gondor),Man
+98,Female,Rían,Man
+99,Male,Rufus Burrows,Hobbit
+100,Unknown,Ruffian Leader,Unknown
+101,Male,Rúmil of Lórien,Elf
+102,Unknown,Rudolph Bolger,Unknown
+103,Male,Rudigar Bolger,Hobbit
+104,Unknown,Ruby Gamgee,Unknown
+105,Male,Roäc,Raven
+106,Male,Rowan Greenhand,Hobbit
+107,Unknown,Andwise Roper,Unknown
+108,Male,Rog,Elf
+109,Unknown,River-woman,Unknown
+110,Male,Ragnor,Man
+111,Male,Ragnir,Man
+112,Male,Radhruin,Man
+113,Unknown,Radbug,Unknown
+114,Male,Radagast,Ainur
+115,Unknown,Olo Proudfoot,Unknown
+116,Unknown,Sancho Proudfoot,Unknown
+117,Male,Odo Proudfoot,Hobbit
+118,Female,Mrs. Proudfoot,Hobbit
+119,Male,Khîm,Dwarf
+120,Male,Khamûl,Man
+121,Female,Ivriniel,Man
+122,Female,Ivorwen,Man
+123,Female,Isilmë,Man
+124,Male,Isilmo,Man
+125,Male,Isildur,Man
+126,Male,Isengrim Took III,Hobbit
+127,Male,Isembold Took,Hobbit
+128,Male,Irmo,Ainur
+129,Male,Iorlas,Man
+130,Female,Ioreth,Man
+131,Female,Inzilbêth,Man
+132,Unknown,Inigo Baggins,Unknown
+133,Male,Ingwion,Elf
+134,Male,Ingwë,Elf
+135,Male,Ingold,Man
+136,Male,Indor,Man
+137,Female,Indis,Elf
+138,Male,Imrazôr,Man
+139,Male,Imrahil,Man
+140,Male,Imlach,Man
+141,Female,Iminyë,Elf
+142,Male,Imin,Elf
+143,Male,Eru Ilúvatar,God
+144,Female,Ilmarë,Ainur
+145,Female,Idril,Elf
+146,Male,Ibûn,Dwarf
+147,Male,Húrin of Emyn Arnen,Man
+148,Male,Húrin II,Man
+149,Male,Húrin I,Man
+150,Male,Húrin,Man
+151,Male,Háma (Helm's son),Man
+152,Male,Háma,Man
+153,Male,Hyarmendacil II,Man
+154,Male,Hyarmendacil I,Man
+155,Unknown,Hurin (Warden of the Keys),Unknown
+156,Male,Huor,Man
+157,Male,Hunthor,Man
+158,Male,Hundar,Man
+159,Male,Hundad,Man
+160,Male,Huan,Wolfhound
+161,Unknown,Tobold Hornblower,Unknown
+162,Male,Tobias Hornblower,Hobbit
+163,Unknown,Tanta Hornblower,Unknown
+164,Male,Horn,Man
+165,Male,Eönwë,Ainur
+166,Male,Eöl,Elf
+167,Female,Eärwen,Elf
+168,Male,Eärnur,Man
+169,Male,Eärnil II,Man
+170,Male,Eärnil I,Man
+171,Male,Eärendur of Númenor,Man
+172,Male,Eärendur of Arnor,Unknown
+173,Male,Eärendur (Lord of Andúnië),Man
+174,Male,Eärendil of Gondor,Man
+175,Male,Eärendil,Half-elf
+176,Female,Estë,Ainur
+177,Male,Estelmo,Man
+178,Male,Erkenbrand,Man
+179,Male,Erestor,Elf
+180,Female,Erendis,Man
+181,Male,Erellont,Elf
+182,Male,Erchirion,Man
+183,Male,Eradan,Man
+184,Female,owyn,Man
+185,Male,Eorl the Young,Man
+186,Male,omer,Man
+187,Male,Enerdhil,Elf
+188,Female,Enelyë,Elf
+189,Male,Enel,Elf
+190,Female,Emeldir,Man
+191,Female,Elwing,Half-elf
+192,Male,Eluréd and Elurín,Elf
+193,Male,Elros,Half-elf
+194,Male,Elrond,Half-elf
+195,Male,Elphir,Man
+196,Unknown,Elmo,Unknown
+197,Male,Elladan and Elrohir,Elf
+198,Male,Elfwine,Man
+199,Female,Elfhild,Man
+200,Male,Elfhelm,Man
+201,Female,Elenwë,Elf
+202,Male,Elendur of Arnor,Man
+203,Male,Elendur,Man
+204,Male,Elendil,Man
+205,Unknown,Elemmírë (elf),Elf
+206,Male,Elemmakil,Elf
+207,Male,Eldarion,Man
+208,Female,Eldalótë,Elf
+209,Male,Eldacar (King of Gondor),Man
+210,Male,Eldacar (King of Arnor),Man
+211,Male,Elboron,Man
+212,Male,Elatan,Man
+213,Female,Eilinel,Man
+214,Female,Eglantine (Banks) Took,Hobbit
+215,Male,Egalmoth (elf),Elf
+216,Male,Egalmoth,Man
+217,Male,Edrahil,Elf
+218,Male,Ecthelion of the Fountain,Elf
+219,Male,Ecthelion II,Man
+220,Male,Ecthelion I,Man
+221,Unknown,Ebor,Unknown
+222,Male,Dúnhere,Man
+223,Female,Dís,Dwarf
+224,Male,Dírhavel,Man
+225,Male,Dírhael,Man
+226,Male,Déorwine,Man
+227,Male,Déor,Man
+228,Male,Déagol,Hobbit
+229,Male,Borlas,Man
+230,Male,Borlad,Man
+231,Male,Pelendur,Man
+232,Male,Pallando,Ainur
+233,Male,Otho Sackville-Baggins,Hobbit
+234,Male,Ostoher,Man
+235,Male,Ossë,Ainur
+236,Male,Orophin,Elf
+237,Male,Oropher,Elf
+238,Male,Oromë,Ainur
+239,Male,Oromendil,Man
+240,Male,Orodreth (Steward),Man
+241,Male,Orodreth,Elf
+242,Unknown,Orleg,Unknown
+243,Male,Ori,Dwarf
+244,Male,Orcobal,Orc
+245,Male,Orchaldor,Man
+246,Male,Ondoher,Man
+247,Male,Olwë,Elf
+248,Male,Old Noakes,Hobbit
+249,Unknown,Old Man Willow,Unknown
+250,Male,Ohtar,Man
+251,Female,Núneth,Man
+252,Male,Númendil,Man
+253,Male,Nár,Dwarf
+254,Male,Náli,Dwarf
+255,Male,Náin II,Dwarf
+256,Male,Náin I,Dwarf
+257,Male,Náin (father of Dáin II Ironfoot),Dwarf
+258,Male,Hob Hayward,Hobbit
+259,Male,Hob Gammidge,Hobbit
+260,Male,Hirluin,Man
+261,Unknown,Hild,Unknown
+262,Male,Hirgon,Man
+263,Male,Herumor (Fourth Age),Man
+264,Male,Herumor,Man
+265,Male,Herucalmo,Man
+266,Male,Herubrand,Man
+267,Male,Herion,Man
+268,Male,Hendor,Elf
+269,Male,Herefara,Man
+270,Male,Henderch,Man
+271,Male,Helm Hammerhand,Man
+272,Unknown,Mat Heathertoes,Unknown
+273,Male,Hatholdir,Man
+274,Male,Hathol,Man
+275,Male,Hathaldir,Man
+276,Female,Hareth,Man
+277,Male,Harding,Man
+278,Male,Hardang,Man
+279,Unknown,Handir,Man
+280,Male,Hamfast of Gamwich,Hobbit
+281,Male,Halmir,Man
+282,Male,Hallatan,Man
+283,Male,Hallas (Steward),Man
+284,Male,Hallacar,Man
+285,Male,Haleth (Helm's son),Man
+286,Female,Haleth,Man
+287,Male,Haldir (Lorien),Elf
+288,Male,Haldir (Haladin),Man
+289,Unknown,Haldar,Unknown
+290,Unknown,Haldad,Unknown
+291,Male,Halbarad,Man
+292,Male,Hador,Man
+293,Male,Gárulf,Man
+294,Male,Hador (Steward),Man
+295,Male,Dáin II Ironfoot,Dwarf
+296,Male,Dáin I,Dwarf
+297,Male,Dwalin,Dwarf
+298,Male,Durin's Bane,Ainur
+299,Male,Durin VII,Dwarf
+300,Unknown,Durin,Unknown
+301,Male,Duinhir,Man
+302,Male,Duilin,Man
+303,Male,Draugluin,Werewolf
+304,Males,Dorlas,Man
+305,Male,Dori,Dwarf
+306,Male,Dodinas Brandybuck,Hobbit
+307,Male,Dior (Steward),Man
+308,Male,Dior,Half-elf
+309,Unknown,Dina Diggle,Unknown
+310,Male,Dinodas Brandybuck,Hobbit
+311,Female,Diamond Took,Hobbit
+312,Male,Dervorin,Man
+313,Male,Derufin,Man
+314,Male,Denethor II,Man
+315,Male,Denethor I,Man
+316,Male,Denethor (First Age),Elf
+317,Male,Damrod,Man
+318,Unknown,Daisy Gamgee,Unknown
+319,Male,Dairuin,Man
+320,Male,Daeron,Elf
+321,Male,Círdan,Elf
+322,Male,Curufin,Elf
+323,Male,in (King of Durin's Folk),Man
+324,Male,in,Dwarf
+325,Male,mar,Ainur
+326,Male,bal,Man
+327,Female,rimë,Elf
+328,Female,rildë,Man
+329,Male,othain,Man
+330,Male,omund,Man
+331,Male,ofor,Man
+332,Female,Zamîn,Man
+333,Female,Yávien,Man
+334,Female,Yavanna,Ainur
+335,Male,Wídfara,Man
+336,Male,Wulf I,Man
+337,Male,Borlach,Man
+338,Male,Borin,Dwarf
+339,Male,Bombur,Dwarf
+340,Male,Tom Bombadil,Unknown
+341,Unknown,Wilimar Bolger,Unknown
+342,Male,Wilibald Bolger,Hobbit
+343,Unknown,Theobald Bolger,Unknown
+344,Unknown,Rudibert Bolger,Unknown
+345,Female,Rosamunda (Took) Bolger,Man
+346,Unknown,Prisca (Baggins) Bolger,Unknown
+347,Male,Odovacar Bolger,Hobbit
+348,Female,Jessamine (Boffin) Bolger,Hobbit
+349,Unknown,Gundahar Bolger,Unknown
+350,Male,Fredegar Bolger,Hobbit
+351,Male,Filibert Bolger,Hobbit
+352,Unknown,Adalgar Bolger,Unknown
+353,Male,Bolg,Orc
+354,Unknown,Boldog (Character),Unknown
+355,Male,Bofur,Dwarf
+356,Unknown,Uffo Boffin,Unknown
+357,Male,Tosto Boffin,Hobbit
+358,Male,Rollo Boffin,Hobbit
+359,Male,Otto Boffin,Hobbit
+360,Unknown,Lavender (Grubb) Boffin,Unknown
+361,Male,Jago Boffin,Hobbit
+362,Female,Ivy (Goodenough) Boffin,Hobbit
+363,Male,Hugo Boffin,Hobbit
+364,Unknown,Gruffo Boffin,Unknown
+365,Male,Griffo Boffin,Hobbit
+366,Female,Gerda (Boffin) Bolger,Hobbit
+367,Male,Folco Boffin,Hobbit
+368,Female,Druda Burrows Boffin,Hobbit
+369,Female,Daisy (Baggins) Boffin,Hobbit
+370,Male,Buffo Boffin,Hobbit
+371,Unknown,Briffo Boffin,Unknown
+372,Male,Bosco Boffin,Hobbit
+373,Male,Basso Boffin,Hobbit
+374,Female,Donnamira (Took) Boffin,Hobbit
+375,Unknown,Bodruith,Unknown
+376,Male,Bob,Hobbit
+377,Male,Blanco,Hobbit
+378,Male,Bladorthin,Man
+379,Male,Black Serpent,Man
+380,Unknown,Bilbo Gardner,Unknown
+381,Male,Bilbo Baggins,Hobbit
+382,Male,Bifur,Dwarf
+383,Female,Berúthiel,Man
+384,Male,Bergil,Man
+385,Male,Beren (Steward),Man
+386,Male,Beren,Man
+387,Male,Berelach,Man
+388,Male,Beren (Belemir's son),Man
+389,Male,Nori,Dwarf
+390,Male,Nolondil,Man
+391,Male,Nob,Hobbit
+392,Female,Niënor,Man
+393,Female,Nina Lightfoot,Hobbit
+394,Female,Nimrodel,Elf
+395,Female,Nimloth (elf),Elf
+396,Female,Nienna,Ainur
+397,Female,Nielíqui,Ainur
+398,Female,Nessanië,Man
+399,Female,Nessa,Ainur
+400,Female,Nerdanel,Elf
+401,Female,Nellas,Elf
+402,Unknown,Nauglath,Unknown
+403,Unknown,Narvi,Unknown
+404,Male,Naugladur,Dwarf
+405,Male,Narmacil II,Man
+406,Male,Narmacil I,Man
+407,Unknown,Nahar,Horse
+408,Unknown,Mûmakil,Unknown
+409,Male,Mîm,Dwarf
+410,Male,Muzgash,Orc
+411,Female,Míriel,Elf
+412,Male,Mouth of Sauron,Man
+413,Unknown,The Moth,Unknown
+414,Unknown,Morwë,Elf
+415,Female,Morwen (Gondor),Man
+416,Female,Morwen,Man
+417,Female,Mithrellas,Elf
+418,Unknown,Minastan,Unknown
+419,Male,Minardil,Man
+420,Male,Minohtar,Man
+421,Male,Merimas Brandybuck,Hobbit
+422,Female,Meril-i-Turinqi,Elf
+423,Male,Meneldor,Eagle
+424,Male,Meneldil,Man
+425,Unknown,Men,Unknown
+426,Male,Melkor,Ainur
+427,Female,Melian,Ainur
+428,Female,Meleth,Man
+429,Male,Mauhúr,Orc
+430,Male,Master of Laketown,Man
+431,Male,Marroc Brandybuck,Hobbit
+432,Male,Marmadas Brandybuck,Hobbit
+433,Male,Marhwini,Man
+434,Male,Marhari,Man
+435,Male,Marcho,Hobbit
+436,Male,Mardil Voronwë,Man
+437,Male,Marach,Man
+438,Male,Manwë,Ainur
+439,Male,Manwendil,Man
+440,Male,Manthor,Man
+441,Male,Mandos,Ainur
+442,Male,Gálmód,Man
+443,Male,Gwindor,Elf
+444,Male,Gwaihir,Eagle
+445,Male,Guthláf,Man
+446,Male,Gundor,Man
+447,Male,Guilin,Elf
+448,Male,Grór,Dwarf
+449,Male,Gróin,Dwarf
+450,Male,Grithnir,Man
+451,Male,Grishnákh,Orc
+452,Male,Grimbold,Man
+453,Male,Grimbeorn,Man
+454,Female,Rose Greenhand,Hobbit
+455,Male,Holman Greenhand,Hobbit
+456,Male,Hending Greenhand,Hobbit
+457,Male,Halfred Greenhand,Hobbit
+458,Male,Erling Greenhand,Hobbit
+459,Male,Great Goblin,Orc
+460,Male,Gorlim,Man
+461,Male,Gram,Man
+462,Male,Gothmog (Lieutenant of Morgul),Orc
+463,Male,Gothmog,Ainur
+464,Male,Gostir,Dragon
+465,Male,"Gormadoc ""Deepdelver"" Brandybuck",Hobbit
+466,Male,Gorhendad (Oldbuck) Brandybuck,Hobbit
+467,Unknown,Gorgol,Unknown
+468,Male,Gorbulas Brandybuck,Hobbit
+469,Male,Gorbag,Orc
+470,Unknown,Bell (Goodchild) Gamgee,Unknown
+471,Unknown,Togo Goodbody,Unknown
+472,Unknown,Lily (Baggins) Goodbody,Unknown
+473,Male,Gollum,Hobbit
+474,Male,Golfimbul,Orc
+475,Female,Hanna (Goldworthy) Brandybuck,Hobbit
+476,Male,Goldwine,Man
+477,Unknown,Goldilocks (Gardner) Took,Unknown
+478,Male,Golasgil,Man
+479,Male,Harry Goatleaf,Man
+480,Female,Glóredhel,Man
+481,Male,Glóin (King of Durin's Folk),Dwarf
+482,Male,Glóin,Dwarf
+483,Male,Gléowine,Man
+484,Male,Glorfindel,Elf
+485,Male,Glirhuin,Man
+486,Male,Glaurung,Dragon
+487,Male,Girion,Man
+488,Unknown,Gimli (Elf),Unknown
+489,Male,Gimli,Dwarf
+490,Male,Gimilzagar,Man
+491,Male,Gimilkhâd,Man
+492,Female,Gilraen,Man
+493,Female,Gilmith,Half-elf
+494,Male,Gilfanon,Elf
+495,Male,Gildor Inglorion,Elf
+496,Male,Gildor (Edain),Man
+497,Male,Gil-galad,Elf
+498,Female,Gildis,Man
+499,Male,Ghân-buri-Ghân,Druedan
+500,Male,Gelmir (of Angrod's kin),Elf
+501,Unknown,Robin Gardner,Unknown
+502,Unknown,Primrose Gardner,Unknown
+503,Male,Gethron,Man
+504,Male,Gelmir,Elf
+505,Unknown,Pippin Gamgee,Unknown
+506,Unknown,Wilcome Cotton,Unknown
+507,Male,Tolman Cotton,Hobbit
+508,Female,Rosie Cotton,Hobbit
+509,Female,Marigold (Gamgee) Cotton,Hobbit
+510,Female,Lily Cotton,Hobbit
+511,Unknown,Carl Cotton,Unknown
+512,Male,Bowman Cotton,Hobbit
+513,Male,Tolman Cotton Jr.,Hobbit
+514,Unknown,Cottar,Unknown
+515,Unknown,Cora Goodbody,Unknown
+516,Male,Ciryon,Man
+517,Male,Ciryatur,Man
+518,Male,Ciryandil,Man
+519,Male,Cirion,Man
+520,Unknown,Poppy (Chubb-Baggins) Bolger,Unknown
+521,Male,Falco Chubb-Baggins,Hobbit
+522,Male,Ceorl,Man
+523,Male,Cemendur (son of Axantur),Man
+524,Male,Cemendur,Man
+525,Male,Celepharn,Man
+526,Male,Celegorm,Elf
+527,Female,Celebrían,Elf
+528,Male,Celebrindor,Man
+529,Male,Celebrimbor,Elf
+530,Male,Celeborn,Elf
+531,Male,Castamir the Usurper,Man
+532,Male,Carcharoth,Werewolf
+533,Unknown,Carc,Unknown
+534,Male,Caranthir,Elf
+535,Male,Calmacil,Man
+536,Male,Caliondo,Man
+537,Unknown,Calimmacil,Unknown
+538,Male,Calimehtar,Man
+539,Male,Bór,Man
+540,Male,Bëor,Man
+541,Male,Barliman Butterbur,Man
+542,Unknown,Myrtle Burrows,Unknown
+543,Unknown,Mosco Burrows,Unknown
+544,Male,Gríma Wormtongue,Man
+545,Male,Witch-king of Angmar,Man
+546,Male,Wiseman Gamwich,Hobbit
+547,Male,Willie Banks,Hobbit
+548,Unknown,Wife of Barach,Unknown
+549,Unknown,Widow Rumble,Unknown
+550,Unknown,Will Whitfoot,Unknown
+551,Most likely male,Watcher in the Water,Dragon
+552,Unknown,Warg Matriarch,Unknown
+553,Male,Walda,Man
+554,Male,Vëantur,Man
+555,Unknown,Vëannë,Unknown
+556,Male,Voronwë,Elf
+557,Male,Vorondil,Man
+558,Female,Vidumavi,Man
+559,Male,Vidugavia,Man
+560,Female,Vardilmë,Man
+561,Male,Vardamir Nólimon,Man
+562,Female,Varda,Ainur
+563,Male,Valandur,Man
+564,Male,Valandil of Andúnië,Man
+565,Male,Valandil,Man
+566,Male,Valacar,Man
+567,Female,Vairë (Elf),Elf
+568,Female,Vairë,Ainur
+569,Male,Urthel,Man
+570,Female,Ungoliant,Spider
+571,Male,Ulwarth,Man
+572,Unknown,Ulrad,Unknown
+573,Male,Ulmo,Ainur
+574,Male,Ulfast,Man
+575,Male,Ulfang,Man
+576,Male,Uldor,Man
+577,Male,Ulbar,Man
+578,Female,Uinen,Unknown
+579,Male,Uglúk,Orc
+580,Male,Ufthak,Orc
+581,Male,Túrin II,Man
+582,Male,Túrin I,Man
+583,Male,Túrin,Man
+584,Unknown,Daddy Twofoot,Unknown
+585,Male,Turgon (Steward),Man
+586,Male,Turgon,Elf
+587,Male,Turambar,Man
+588,Male,Tuor,Man
+589,Male,Tulkastor,Elf
+590,Male,Tulkas,Ainur
+591,Male,Treebeard,Ent
+592,Male,Sigismond Took,Hobbit
+593,Female,Rosa (Baggins) Took,Hobbit
+594,Male,Beregond (Captain),Man
+595,Male,Beregond,Man
+596,Male,Bereg,Man
+597,Male,Beorn,Man
+598,Male,Belen,Man
+599,Male,Belemir,Man
+600,Male,Belegund,Man
+601,Male,Belegorn,Man
+602,Male,Beleg of Arnor,Man
+603,Male,Beleg,Elf
+604,Male,Belecthor II,Man
+605,Male,Belecthor I,Man
+606,Female,Beldis,Man
+607,Male,Beldir,Man
+608,Male,Beechbone,Ent
+609,Male,Bard II,Man
+610,Male,Bard,Man
+611,Male,Baranor,Man
+612,Male,Baran,Man
+613,Male,Barahir (Steward),Man
+614,Unknown,Barahir (Fourth Age),Unknown
+615,Male,Barahir,Man
+616,Male,Baragund,Man
+617,Male,Balin,Dwarf
+618,Unknown,Baldor,Unknown
+619,Unknown,Balcmeg,Unknown
+620,Male,Bain,Man
+621,Unknown,Ruby (Bolger) Baggins,Unknown
+622,Male,Porto Baggins,Hobbit
+623,Male,Ponto Baggins II,Hobbit
+624,Unknown,Ponto Baggins I,Unknown
+625,Male,Ponto Baggins,Hobbit
+626,Unknown,Polo Baggins,Unknown
+627,Female,Peony (Baggins) Burrows,Hobbit
+628,Unknown,Pansy Baggins,Unknown
+629,Unknown,Man in the Moon,Unknown
+630,Male,Malvegil,Man
+631,Female,"Malva ""Headstrong"" Brandybuck",Hobbit
+632,Male,Mallor,Man
+633,Male,Malbeth the Seer,Man
+634,Unknown,Malantur,Unknown
+635,Unknown,Mallor (BOH),Unknown
+636,Male,Malach,Man
+637,Female,Mairen,Man
+638,Male,Mahtan,Elf
+639,Male,Magor,Man
+640,Male,Maglor,Elf
+641,Male,Farmer Maggot,Hobbit
+642,Male,Maeglin,Elf
+643,Male,Maedhros,Elf
+644,Male,Mablung the Ranger,Man
+645,Male,Mablung,Elf
+646,Female,Lúthien,Elf
+647,Male,Lóni,Dwarf
+648,Male,Brytta Léofa,Man
+649,Male,Léod,Man
+650,Male,Lungorthin,Ainur
+651,Male,Lugdush,Orc
+652,Female,Lothíriel,Man
+653,Male,Lorgan,Man
+654,Female,Lindórië,Man
+655,Male,Lindo,Elf
+656,Female,Lindissë,Man
+657,Male,Lindir,Elf
+658,Unknown,Letter 211,Unknown
+659,Male,Lenwë,Elf
+660,Male,Legolas (elf of Gondolin),Elf
+661,Male,Legolas,Elf
+662,Male,Larnach,Man
+663,Male,Landroval,Eagle
+664,Female,Lalaith,Man
+665,Unknown,Hamfast Gardner,Unknown
+666,Female,Elanor Gardner,Hobbit
+667,Male,Gandalf,Ainur
+668,Male,Gamling,Man
+669,Male,Samwise Gamgee,Hobbit
+670,Unknown,Rose Gamgee,Unknown
+671,Unknown,Gamil Zirak,Unknown
+672,Female,May Gamgee,Hobbit
+673,Male,Hamson Gamgee,Hobbit
+674,Male,Hamfast Gamgee,Hobbit
+675,Male,Halfred Gamgee,Hobbit
+676,Male,Frodo Gardner,Hobbit
+677,Female,Daisy Gamgee I,Hobbit
+678,Unknown,Bilbo Gamgee,Unknown
+679,Unknown,Halfast Gamgee,Unknown
+680,Unknown,Merry Gamgee,Unknown
+681,Male,Galion,Elf
+682,Male,Galdor of the Tree,Elf
+683,Male,Galdor of the Havens,Elf
+684,Male,Galdor,Man
+685,Unknown,Galar,Unknown
+686,Female,Galadriel,Elf
+687,Male,Galathil,Elf
+688,Male,Galador,Half-elf
+689,Unknown,Fíriel Fairbairn,Unknown
+690,Female,Fíriel,Man
+691,Male,Fíli and Kíli,Dwarf
+692,Male,Fëanor,Elf
+693,Male,Fundin,Dwarf
+694,Unknown,Fuithluin,Unknown
+695,Male,Fuinur,Man
+696,Male,Frór,Dwarf
+697,Male,Fréawine,Man
+698,Male,Fréaláf Hildeson,Man
+699,Male,Fréa,Man
+700,Male,Frár,Dwarf
+701,Male,Frumgar,Man
+702,Male,Frerin,Dwarf
+703,Male,Freca,Man
+704,Male,Fram,Man
+705,Male,Forweg,Man
+706,Male,Fortinbras Took I,Hobbit
+707,Male,Forthwini,Man
+708,Male,Forlong,Man
+709,Male,Folcwine,Man
+710,Male,Folcred,Man
+711,Male,Folca,Man
+712,Male,Flói,Dwarf
+713,Unknown,Fladrif,Unknown
+714,Unknown,Moro Burrows,Unknown
+715,Male,Minto Burrows,Hobbit
+716,Male,Milo Burrows,Hobbit
+717,Male,Bucca of the Marish,Hobbit
+718,Unknown,Broncho Stonecrow,Unknown
+719,Female,Sapphira (Brockhouse) Boffin,Hobbit
+720,Male,Bregor,Man
+721,Female,Asphodel (Brandybuck) Burrows,Hobbit
+722,Unknown,Brodda,Unknown
+723,Male,Bregolas,Man
+724,Male,Brego,Man
+725,Male,Bregalad,Ent
+726,Unknown,Salvia (Brandybuck) Bolger,Unknown
+727,Unknown,Rorimac Brandybuck,Unknown
+728,Female,Primula (Brandybuck) Baggins,Hobbit
+729,Female,Mirabella (Took) Brandybuck,Hobbit
+730,Male,Seredic Brandybuck,Hobbit
+731,Unknown,Merimac Brandybuck,Unknown
+732,Unknown,Orgulas Brandybuck,Unknown
+733,Male,Meriadoc Brandybuck,Hobbit
+734,Female,Mentha Brandybuck,Hobbit
+735,Female,Melilot Brandybuck,Hobbit
+736,Male,Madoc Brandybuck,Hobbit
+737,Unknown,Ilberic Brandybuck,Unknown
+738,Unknown,Gorbadoc Brandybuck,Unknown
+739,Unknown,Marmadoc Brandybuck,Unknown
+740,Female,Estella (Bolger) Brandybuck,Hobbit
+741,Female,Hilda Brandybuck,Hobbit
+742,Female,Esmeralda Brandybuck,Hobbit
+743,Unknown,Doderic Brandybuck,Unknown
+744,Female,Celandine Brandybuck,Hobbit
+745,Unknown,Berilac Brandybuck,Unknown
+746,Female,Amaranth Brandybuck,Hobbit
+747,Female,Adaldrida (Bolger) Brandybuck,Hobbit
+748,Unknown,Brandir,Man
+749,Male,Brand,Man
+750,Female,Primrose Bracegirdle,Hobbit
+751,Male,Bruno Bracegirdle,Hobbit
+752,Male,Blanco Bracegirdle,Hobbit
+753,Male,Borthand,Man
+754,Male,Borondir,Man
+755,Male,Boron,Man
+756,Male,Boromir (Steward),Man
+757,Male,Boromir (House of Bëor),Man
+758,Unknown,Reginard Took,Unknown
+759,Unknown,Pimpernel Took,Unknown
+760,Unknown,Pervinca Took,Unknown
+761,Male,Peregrin Took,Hobbit
+762,Female,Pearl Took,Hobbit
+763,Male,Paladin Took II,Hobbit
+764,Unknown,Lalia (Clayhanger) Took,Unknown
+765,Male,Isembard Took,Hobbit
+766,Male,Hildigrim Took,Hobbit
+767,Male,Hildifons Took,Hobbit
+768,Male,Hildibrand Took,Hobbit
+769,Male,Gerontius Took,Hobbit
+770,Unknown,Flambard Took,Unknown
+771,Unknown,Ferdinand Took,Unknown
+772,Male,Ferumbras III Took,Hobbit
+773,Male,Adelard Took,Hobbit
+774,Female,Adamanta (Chubb) Took,Hobbit
+775,Unknown,Ferdibrand Took,Unknown
+776,Male,Adalgrim Took,Hobbit
+777,Unknown,Everard Took,Unknown
+778,Male,Bandobras Took,Hobbit
+779,Male,Isumbras Took III,Hobbit
+780,Male,Isengrim Took II,Hobbit
+781,Male,Fortinbras Took II,Hobbit
+782,Unknown,Tolman Gardner,Unknown
+783,Male,Isumbras Took I,Hobbit
+784,Male,Faramir Took I,Hobbit
+785,Male,"Tom, Bert, and William",Troll
+786,Female,Tindómiel,Man
+787,Unknown,Tim,Unknown
+788,Male,Tilion,Ainur
+789,Unknown,Théodwyn,Unknown
+790,Male,Théodred,Man
+791,Male,Théoden,Man
+792,Female,Thuringwethil,Vampire
+793,Male,Thrór,Dwarf
+794,Male,Thráin II,Dwarf
+795,Male,Thranduil,Elf
+796,Male,Thorondor,Eagle
+797,Male,Thráin I,Dwarf
+798,Male,Thorondir,Man
+799,Male,Thorin III Stonehelm,Dwarf
+800,Male,Thorin II Oakenshield,Dwarf
+801,Male,Thorin I,Dwarf
+802,Male,Thingol,Elf
+803,Male,Thengel,Man
+804,Male,The King of the Dead,Man
+805,Male,Telemnar,Man
+806,Male,Telchar,Dwarf
+807,Female,Tatië,Elf
+808,Male,Telumehtar,Man
+809,Male,Tata,Elf
+810,Male,Tarondor of Arnor,Man
+811,Male,Targon,Man
+812,Unknown,Mimosa (Bunce) Baggins,Unknown
+813,Male,Longo Baggins,Hobbit
+814,Female,Laura (Grubb) Baggins,Hobbit
+815,Male,Tarondor,Man
+816,Male,Tarciryan,Man
+817,Male,Mungo Baggins,Hobbit
+818,Unknown,Largo Baggins,Unknown
+819,Male,Frodo Baggins,Hobbit
+820,male,Fosco Baggins,Hobbit
+821,Male,Dudo Baggins,Hobbit
+822,Male,Drogo Baggins,Hobbit
+823,Unknown,Dora Baggins,Unknown
+824,Unknown,Bingo Baggins,Unknown
+825,Unknown,Chica (Chubb) Baggins,Unknown
+826,Male,Bungo Baggins,Hobbit
+827,Female,Berylla (Boffin) Baggins,Hobbit
+828,Female,Belladonna (Took) Baggins,Hobbit
+829,Male,Balbo Baggins,Hobbit
+830,Female,Angelica Baggins,Hobbit
+831,Male,Azog,Orc
+832,Male,Azaghâl,Dwarf
+833,Male,Axantur,Man
+834,Male,Aulë,Ainur
+835,Male,Aulendil (Vardamir's son),Man
+836,Male,Atanatar II,Man
+837,Male,Atanatar I,Man
+838,Male,Atanalcar,Man
+839,Unknown,Asgon,Unknown
+840,Female,Arwen,Half-elf
+841,Male,Arveleg II,Man
+842,Male,Arveleg I,Man
+843,Male,Arvegil,Man
+844,Male,Arvedui,Man
+845,Male,Arthad,Man
+846,Unknown,Artamir,Unknown
+847,Male,Arminas,Elf
+848,Female,Arien,Ainur
+849,Male,Argonui,Man
+850,Male,Argon,Elf
+851,Male,Argeleb II,Man
+852,Male,Argeleb I,Man
+853,Female,Aredhel,Elf
+854,Male,Ardamir (son of Axantur),Man
+855,Male,Arciryas,Man
+856,Male,Aravorn,Man
+857,Male,Aravir,Man
+858,Male,Araval,Man
+859,Male,Arathorn II,Man
+860,Male,Arathorn I,Man
+861,Male,Aratan,Man
+862,Male,Arassuil,Man
+863,Male,Araphor,Man
+864,Male,Arantar,Man
+865,Male,Araphant,Man
+866,Male,Aranwë,Elf
+867,Male,Aranuir,Man
+868,Male,Aranarth,Man
+869,Male,Arahael,Man
+870,Male,Arahad II,Man
+871,Male,Arahad I,Man
+872,Male,Aragost,Man
+873,Male,Aragorn II Elessar,Man
+874,Male,Aragorn I,Man
+875,Male,Araglas,Man
+876,Male,Arador,Man
+877,Male,Ar-Zimrathôn,Man
+878,Male,Angamaitë,Man
+879,Male,Andróg,Man
+880,Female,Andreth,Man
+881,Male,Ancalagon,Dragon
+882,Male,Anborn,Man
+883,Male,Anardil,Man
+884,Female,Anairë,Elf
+885,Male,Amrothos,Man
+886,Unknown,Andvír,Unknown
+887,Male,Amroth,Elf
+888,Male,Amrod,Elf
+889,Male,Amras,Elf
+890,Male,Amlaith,Man
+891,Unknown,Amlach,Unknown
+892,Male,Amdír,Elf
+893,Female,Amarië,Elf
+894,Male,Amandil,Man
+895,Male,Alphros,Man
+896,Female,Almiel,Man
+897,Female,Ailinel,Man
+898,Female,Almarian,Man
+899,Male,Algund,Man
+900,Male,Aldor,Man
+901,Male,Aldamir,Man
+902,Male,Alatar,Ainur
+903,Male,Aglahad,Man
+904,Unknown,Aghan,Unknown
+905,Unknown,Agathor,Unknown
+906,Female,Aerin,Man
+907,Unknown,Aerandir,Unknown
+908,Male,Aegnor,Elf
+909,Male,Adrahil II,Man
+910,Male,Adrahil I,Man
